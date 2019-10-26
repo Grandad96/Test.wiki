@@ -1,2 +1,2 @@
 Welcome to the Test wiki!
-![](https://ibb.co/cNqLNLg)
+`https://ibb.co/qs8J07L`
